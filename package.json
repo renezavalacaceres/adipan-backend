@@ -1,0 +1,34 @@
+{
+  "name": "programacion",
+  "version": "1.0.0",
+  "description": "Backend de la aplicacion adipan",
+  "keywords": [
+    "flutter",
+    "adipan",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "author": "Rene zavala",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google-cloud/storage": "^7.16.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "http": "^0.0.1-security",
+    "jsonwebtoken": "^9.0.2",
+    "mercadopago": "^2.9.0",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.1",
+    "mysql2": "^3.14.1",
+    "nodemailer": "^7.0.9",
+    "passport": "^0.4.1",
+    "passport-jwt": "^4.0.1",
+    "socket.io": "^4.8.1"
+  }
+}
